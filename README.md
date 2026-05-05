@@ -1,4 +1,6 @@
 # Tarea Clase 10-Arquitectura y Analítica del MVP
+# Grupo 11
+
 ## Ruta Óptima - Sistema Logístico
 
 Optimizar la clasificación y análisis de envíos logísticos mediante un sistema que permite registrar paquetes, calcular costos y visualizar información clave para la toma de decisiones.
